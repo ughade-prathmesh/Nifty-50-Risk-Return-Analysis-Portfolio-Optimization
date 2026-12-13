@@ -36,17 +36,3 @@ Optimal Sharpe Ratio: [Insert your Max Sharpe Ratio, e.g., 1.42] with an expecte
 
 Diversification Impact: Demonstrated how combining low-correlation sectors reduces overall portfolio variance compared to single-stock or equal-weighted benchmarks.
 
-🖥️ Dashboard Preview
-
-🚀 How to Run
-
-Clone this repository:
-
-git clone https://github.com/tejasssawant017-arch/nifty50-portfolio-optimization.git
-
-
-Open notebooks/nifty50_optimization.ipynb in Google Colab or Jupyter Notebook and run all cells to fetch updated market data and generate optimal weights.
-
-Execute sql/nifty50_analysis.sql in MySQL Workbench to recreate the database tables and views.
-
-Open dashboard/nifty50_dashboard.pbix in Power BI Desktop to explore the interactive visuals.
